@@ -9,7 +9,7 @@ on:
   #   - cron: '0 */2 * * *'
  on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
     inputs:
         description: '最多检测多少个节点（默认 150 保护 CF 免费额度，0 = 全部）'
